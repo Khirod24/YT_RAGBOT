@@ -1,0 +1,9 @@
+python-dotenv
+langchain
+youtube-transcript-api 
+langchain-community 
+langchain-google-genai 
+google-generativeai
+tiktoken
+faiss-cpu
+streamlit
